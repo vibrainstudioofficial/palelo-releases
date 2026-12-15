@@ -1,0 +1,22 @@
+# Changelog — Palelo ! Stone Age Adventure
+
+## v2.0.0 (2026-12-15)
+
+### Desktop Runtime & Performa
+- Migrasi penuh dari Electron ke **Tauri v2 (Rust Native)** — ukuran installer turun drastis menjadi ~2.49 MB (`Setup`) dan ~4.66 MB (`Portable`).
+- Penandatanganan skor leaderboard anti-cheat HMAC-SHA256 langsung di binary Rust native.
+- Atomic file save persistence dengan integritas SHA-256 + sinkronisasi `localStorage`.
+- Deterministic **60Hz Fixed Timestep Physics** (`1/60s` accumulator) dan efek *Hit-Stop* saat tumbukan/parry.
+- Dukungan penuh **Web Gamepad API** (Xbox / PlayStation / Switch Controller).
+
+### Visual & Hi-Res Pixel Art Overhaul
+- Upgrade seluruh sprite T-Rex/Raptor ke **`112x88`** + animasi *idle breathing* & archetype overlays (`Armored`, `Sprinter`, `Spitter`).
+- Upgrade seluruh **6 World Boss** (`Alpha T-Rex`, `Scorpion King`, `Spore Toad`, `Frost Mammoth`, `Magma Golem`, `Celestial Ptero`) ke buffer **`128x128`** hi-res dengan outline `1px` dan mode *Enrage*.
+- Upgrade **Burung Gua / Pterodactyl (`84x56`, 4 frame kepakan)** dan **Stone Armadillo (`64x64`, 4 frame rotasi)**.
+- Upgrade **Totem Sakral Dayak (`64x96` & `64x112`)** dan **Api Obor Pixel (`48x48`, 4 frame)**, serta 3 variasi batu masonry + rumput dinamis di semua bioma.
+- Optimasi latar parallax ke progressive `960x540` mozjpeg.
+
+### Gameplay, Leveling & Enemy AI
+- Generator level modular (*seeded chunk generator*) di 6 bioma dengan gimmick nyata (`ICE_SLIP`, stalaktit jatuh, pasir hisap, geyser lahar/spora, updraft angin, dinding retak berharta karun, dan checkpoint).
+- **7 Archetype AI Musuh** (`PATROL`, `SPRINTER`, `FLYER`, `SPITTER`, `ARMORED`, `AMBUSHER`, `ROLLER`) dengan mekanik **Club Parry** & **Shell Bowling**.
+- **Kuil Upgrade Relik Purba** menggunakan Fosil Emas untuk membuka Gada Lv1–3, Vitality HP, Molotov, Double Jump, dan Ground Pound.
