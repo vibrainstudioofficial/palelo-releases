@@ -4,7 +4,7 @@
 - **Hi-Res Boot Splash (10 Detik + Indikator Loading Lengkap)**: Layar splash tampil 10 detik menggunakan sprite hi-res (`64x64` Palelo & `112x88` T-Rex detail) dengan papan batu berukir **`PALELO !`** berbaut, progress bar berkilau + persentase (`1%–100%`), ikon loading berputar, dan teks tahapan `LOADING: ...`, serta pengaman input agar menu di belakang tidak terpicu saat loading berjalan.
 - **Fast Boot + Animasi Loading Palelo & T-Rex**: Lazy-cache sprite berat (`128x128` Bosses & bioma lain) + optimasi bundle (`~840 KB`) + animasi boot instan langsung di `index.html` (Palelo joget bareng & `BONK!` T-Rex).
 - **Informasi Solo Dev**: Pembaruan layar Tentang Game ke **Solo Dev : Fran Setiawan** (`japri@frans.web.id`, `https://frans.web.id`).
-- **Auto-Update Ready**: Perbaikan flag background installer (`CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP`).
+- **Auto-Update Wajib (Mandatory Lockout & Hardened Installer)**: Jika versi lebih baru tersedia, game langsung mengunci akses bermain ke layar Prasasti Batu **`⚠ UPDATE WAJIB DIPERLUKAN`**, mengunduh otomatis segera setelah game dibuka, memverifikasi ukuran penuh file `.exe`, mengganti binary secara aman (`Move-Item` + `Copy-Item` fallback), serta otomatis install & restart (dengan fallback `[R]` ulang & `[B]` buka halaman rilis).
 
 ## v2.0.0 (2026-12-15)
 
