@@ -1,5 +1,9 @@
 # Changelog — Palelo ! Stone Age Adventure
 
+## v2.0.5 (2026-12-15)
+- **Native Rust Leaderboard Client (`submit_leaderboard_native` & `fetch_leaderboard_native`)**: Pengiriman dan pengambilan data leaderboard global sekarang dieksekusi langsung melalui HTTP Rust native (`ureq` + HMAC-SHA256) ke `https://score.frans.web.id` (bebas dari kendala CORS/TLS WebView2 maupun efek obfuskasi JS).
+- **Perbaikan Modal Profil & Simpan High Score**: Mencegah double-submit saat menekan `Enter`/`Spasi`, otomatis membaca high score tersimpan dari save data saat membuka Papan Skor, dan memberi info toast yang jelas bila skor masih 0.
+
 ## v2.0.4 (2026-12-15)
 - **Perbaikan Penuh Leaderboard Global (`score.frans.web.id`)**:
   - Otomatis mengirim skor ke server setiap kali menyelesaikan **Stage Clear** (`1-1`, `1-2`, dst.) maupun **Game Over** jika pemain sudah mengisi Nama & Email.
