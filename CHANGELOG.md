@@ -1,5 +1,10 @@
 # Changelog — Palelo ! Stone Age Adventure
 
+## v2.0.1 (2026-12-15)
+- **Tanpa Splash Screen**: Menghapus layar splash desktop & web sehingga game langsung terbuka instan ke Title Screen.
+- **Informasi Solo Dev**: Pembaruan layar Tentang Game ke **Solo Dev : Fran Setiawan** (`japri@frans.web.id`, `https://frans.web.id`).
+- **Auto-Update Ready**: Dirilis sebagai target verifikasi pembaruan otomatis di latar belakang dari `v2.0.0`.
+
 ## v2.0.0 (2026-12-15)
 
 ### Desktop Runtime, Auto-Update & UI Sederhana

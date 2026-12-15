@@ -8,14 +8,14 @@
 
 ---
 
-## Download (v2.0.0 — Windows 64-bit)
+## Download (v2.0.1 — Windows 64-bit)
 
 | Paket | Deskripsi | Ukuran | Download |
 |---|---|---:|---|
-| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.0 Portable.exe`) | ~5.77 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.2.0.0.Portable.exe) |
-| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.0.exe`) | ~3.03 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.Setup.2.0.0.exe) |
+| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.1 Portable.exe`) | ~5.78 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.1/Palelo.Stone.Age.Adventure.2.0.1.Portable.exe) |
+| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.1.exe`) | ~3.03 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.1/Palelo.Stone.Age.Adventure.Setup.2.0.1.exe) |
 
-Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudioofficial/palelo-releases/releases/tag/v2.0.0)**, atau clone repo ini untuk mendapatkan kedua file `.exe` langsung dari folder root.
+Atau buka halaman **[GitHub Releases v2.0.1](https://github.com/vibrainstudioofficial/palelo-releases/releases/tag/v2.0.1)**, atau clone repo ini untuk mendapatkan kedua file `.exe` langsung dari folder root.
 
 ---
 
@@ -58,6 +58,7 @@ Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudiooff
 
 ## Dukungan & Kontak
 
-- **Pengembang**: Solo Dev — Frans
-- **Email Support**: `support@vibrain.my.id`
+- **Pengembang**: Solo Dev — Fran Setiawan
+- **Email Support**: `japri@frans.web.id`
+- **Website**: https://frans.web.id
 - **Detail Perubahan**: Lihat [CHANGELOG.md](CHANGELOG.md)
