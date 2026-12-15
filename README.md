@@ -12,8 +12,8 @@
 
 | Paket | Deskripsi | Ukuran | Download |
 |---|---|---:|---|
-| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.0 Portable.exe`) | ~4.66 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo%20!%20Stone%20Age%20Adventure%202.0.0%20Portable.exe) |
-| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.0.exe`) | ~2.49 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo%20!%20Stone%20Age%20Adventure%20Setup%202.0.0.exe) |
+| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.0 Portable.exe`) | ~4.66 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.2.0.0.Portable.exe) |
+| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.0.exe`) | ~2.49 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.Setup.2.0.0.exe) |
 
 Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudioofficial/palelo-releases/releases/tag/v2.0.0)**, atau clone repo ini untuk mendapatkan kedua file `.exe` langsung dari folder root.
 
