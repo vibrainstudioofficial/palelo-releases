@@ -5,7 +5,7 @@
 ### Desktop Runtime, Auto-Update & UI Sederhana
 - Migrasi penuh dari Electron ke **Tauri v2 (Rust Native)** — ukuran ~3.03 MB (`Setup`) dan ~5.77 MB (`Portable`).
 - **Auto-Update & Silent Background Install** di Rust (`updater.rs`): cek rilis GitHub otomatis di latar belakang, download progresif ke cache lokal, dan instalasi senyap otomatis (`/S` untuk Setup atau atomic swap untuk Portable) via `[U]` / Pengaturan / saat keluar game.
-- **Penyederhanaan Menu & UI**: Hapus panel kontrol bawah dari `index.html`, tata ulang Menu Judul & Pause agar ringkas dengan layar **Pengaturan** terpadu (Bahasa, Profil, Audio, CRT, Update, Tentang Game), perbarui credit *About Game* ke **Solo Dev : Frans**, serta ringkas HUD dalam game.
+- **Penyederhanaan Menu & UI Prasasti Batu**: Hapus panel kontrol bawah dari `index.html`, tata ulang seluruh dialog/modal (Profil, Pause, Pilih Stage, Pengaturan, Papan Skor, Kuil Relik, Gacha, Stage Clear, Game Over, dan Toast) menggunakan bingkai **Prasasti Batu Purba** anti-overflow, tambahkan animasi **Title Screen 2-Babak** (Palelo mengejar T-Rex & terbang memakai Gantole dikejar Pterodactyl), perbarui credit *About Game* ke **Solo Dev : Frans**, serta ringkas HUD dalam game.
 - Penandatanganan skor leaderboard anti-cheat HMAC-SHA256 langsung di binary Rust native.
 - Atomic file save persistence dengan integritas SHA-256 + sinkronisasi `localStorage`.
 - Deterministic **60Hz Fixed Timestep Physics** (`1/60s` accumulator) dan efek *Hit-Stop* saat tumbukan/parry.

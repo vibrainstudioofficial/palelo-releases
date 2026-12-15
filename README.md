@@ -23,7 +23,7 @@ Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudiooff
 
 - **Native Desktop Runtime (Tauri v2 / Rust)**: Ringan (~5.77 MB portable, ~3.03 MB installer) dengan OS WebView2 bawaan Windows, save persistence atomik ber-checksum SHA-256, dan anti-cheat native HMAC-SHA256.
 - **Auto-Update & Background Install**: Mengecek rilis terbaru otomatis dari GitHub Releases, mengunduh pembaruan di latar belakang, dan meng-install senyap (`/S` untuk Setup atau hot-swap untuk Portable) saat restart/keluar.
-- **UI & Menu Ringkas**: Tampilan layar game lebih luas tanpa bar kontrol bawah yang padat, Menu Judul & Pause lebih rapi dengan layar **Pengaturan** terpadu, serta HUD minimalis.
+- **UI Prasasti Batu & Title Diorama**: Seluruh kotak dialog & menu memakai bingkai prasasti batu purba bebas terpotong, dengan animasi *Title Screen* Palelo mengejar T-Rex dan terbang memakai Gantole dikejar Pterodactyl.
 - **Hi-Res Pixel Art Overhaul**:
   - **T-Rex / Raptor (`112x88`)** lengkap dengan animasi idle breathing & 6 variasi warna bioma.
   - **6 World Boss (`128x128`)** — Alpha T-Rex, Scorpion King, Spore Toad, Frost Mammoth, Magma Golem, dan Celestial Ptero — lengkap dengan 2 fase & *Enrage Mode*.
