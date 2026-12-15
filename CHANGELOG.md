@@ -1,7 +1,8 @@
 # Changelog — Palelo ! Stone Age Adventure
 
 ## v2.0.1 (2026-12-15)
-- **Fast Boot + Animasi Loading Palelo & T-Rex**: Lazy-cache sprite berat (`128x128` Bosses & bioma lain) + optimasi bundle (`1.36 MB → 841 KB`) + animasi boot instan langsung di `index.html` (tulisan **PALELO !** & animasi Palelo joget bareng / `BONK!` T-Rex).
+- **Hi-Res Boot Splash & Prasasti Ukiran `PALELO !` Berbaut**: Upgrade layar loading awal menggunakan sprite resolusi tinggi setara in-game (`64x64` PNG karakter utama & `112x88` T-Rex detail) serta papan batu granit berukir **`PALELO !`** lengkap dengan baut/paku keling perunggu di setiap sudut dan sambungan huruf.
+- **Fast Boot + Animasi Loading Palelo & T-Rex**: Lazy-cache sprite berat (`128x128` Bosses & bioma lain) + optimasi bundle (`~840 KB`) + animasi boot instan langsung di `index.html` (Palelo joget bareng & `BONK!` T-Rex).
 - **Informasi Solo Dev**: Pembaruan layar Tentang Game ke **Solo Dev : Fran Setiawan** (`japri@frans.web.id`, `https://frans.web.id`).
 - **Auto-Update Ready**: Perbaikan flag background installer (`CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP`).
 
