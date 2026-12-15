@@ -1,5 +1,11 @@
 # Changelog — Palelo ! Stone Age Adventure
 
+## v2.0.4 (2026-12-15)
+- **Perbaikan Penuh Leaderboard Global (`score.frans.web.id`)**:
+  - Otomatis mengirim skor ke server setiap kali menyelesaikan **Stage Clear** (`1-1`, `1-2`, dst.) maupun **Game Over** jika pemain sudah mengisi Nama & Email.
+  - Memperbaiki *stale* `pendingStage` & *timeout* jaringan (diperpanjang ke 6–8 detik) agar skor tetap terkirim pada koneksi lambat.
+  - Penyesuaian batas kewajaran skor kumulatif per World di backend D1 (`score.frans.web.id`) dan deduplikasi *best score* per email.
+
 ## v2.0.3 (2026-12-15)
 - **Splash Screen Sinematik 3-Babak (10 Detik)**: Intro layar lebar ber-letterbox dengan *camera push-in*, berkas cahaya matahari menembus hutan, siluet pterodactyl terbang, api unggun tebing, jatuhnya prasasti judul berdebu & bergetar, koreografi lari masuk → joget bareng → pukulan `BONK!` ber-efek *hit-stop flash* & gelombang kejut, serta bar loading di letterbox bawah.
 - **Logo Batu Zaman Batu `PALELO !` (`440×124`)**: Papan batu pasir purba bergerigi dengan mahkota paku batu, balok kayu bertulang berikat tali rami silang (`X`), ukiran petroglif gua, lumut/sulur hutan, dan huruf monolith batu bertakik baut ukiran.
