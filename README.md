@@ -4,7 +4,7 @@
   <img src="assets/hero_promo_1920x1080.jpg" alt="Palelo ! Stone Age Adventure Banner" width="760" />
 </p>
 
-**Palelo ! Stone Age Adventure** adalah game *retro arcade platformer* bertema Zaman Batu Nusantara dari **Vibrain Studio**. Repository ini khusus menyediakan **versi compiled siap pakai** (Portable & Installer Windows x64) tanpa source code.
+**Palelo ! Stone Age Adventure** adalah game *retro arcade platformer* bertema Zaman Batu Nusantara (**Solo Dev: Frans**). Repository ini khusus menyediakan **versi compiled siap pakai** (Portable & Installer Windows x64) tanpa source code.
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Paket | Deskripsi | Ukuran | Download |
 |---|---|---:|---|
-| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.0 Portable.exe`) | ~4.66 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.2.0.0.Portable.exe) |
-| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.0.exe`) | ~2.49 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.Setup.2.0.0.exe) |
+| **Portable (`x64`)** | Langsung jalan tanpa instalasi (`Palelo ! Stone Age Adventure 2.0.0 Portable.exe`) | ~5.77 MB | [Download Portable](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.2.0.0.Portable.exe) |
+| **Setup Installer (`x64`)** | Installer NSIS resmi (Bahasa Indonesia & English) (`Palelo ! Stone Age Adventure Setup 2.0.0.exe`) | ~3.03 MB | [Download Setup](https://github.com/vibrainstudioofficial/palelo-releases/releases/download/v2.0.0/Palelo.Stone.Age.Adventure.Setup.2.0.0.exe) |
 
 Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudioofficial/palelo-releases/releases/tag/v2.0.0)**, atau clone repo ini untuk mendapatkan kedua file `.exe` langsung dari folder root.
 
@@ -21,7 +21,9 @@ Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudiooff
 
 ## Fitur Utama v2.0.0
 
-- **Native Desktop Runtime (Tauri v2 / Rust)**: Ringan (~4.7 MB portable, ~2.5 MB installer) dengan OS WebView2 bawaan Windows, save persistence atomik ber-checksum SHA-256, dan anti-cheat native HMAC-SHA256.
+- **Native Desktop Runtime (Tauri v2 / Rust)**: Ringan (~5.77 MB portable, ~3.03 MB installer) dengan OS WebView2 bawaan Windows, save persistence atomik ber-checksum SHA-256, dan anti-cheat native HMAC-SHA256.
+- **Auto-Update & Background Install**: Mengecek rilis terbaru otomatis dari GitHub Releases, mengunduh pembaruan di latar belakang, dan meng-install senyap (`/S` untuk Setup atau hot-swap untuk Portable) saat restart/keluar.
+- **UI & Menu Ringkas**: Tampilan layar game lebih luas tanpa bar kontrol bawah yang padat, Menu Judul & Pause lebih rapi dengan layar **Pengaturan** terpadu, serta HUD minimalis.
 - **Hi-Res Pixel Art Overhaul**:
   - **T-Rex / Raptor (`112x88`)** lengkap dengan animasi idle breathing & 6 variasi warna bioma.
   - **6 World Boss (`128x128`)** — Alpha T-Rex, Scorpion King, Spore Toad, Frost Mammoth, Magma Golem, dan Celestial Ptero — lengkap dengan 2 fase & *Enrage Mode*.
@@ -56,6 +58,6 @@ Atau buka halaman **[GitHub Releases v2.0.0](https://github.com/vibrainstudiooff
 
 ## Dukungan & Kontak
 
-- **Pengembang**: Vibrain Studio
+- **Pengembang**: Solo Dev — Frans
 - **Email Support**: `support@vibrain.my.id`
 - **Detail Perubahan**: Lihat [CHANGELOG.md](CHANGELOG.md)
